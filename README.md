@@ -1,7 +1,6 @@
 # Kubernetes Platform
 
-A local enterprise-style Kubernetes platform
-built on Windows 11 and VMware.
+A local Kubernetes platform built on Windows 11 and VMware.
 
 ## Infrastructure
 
